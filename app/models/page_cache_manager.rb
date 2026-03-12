@@ -1,5 +1,4 @@
 class PageCacheManager
-  include ActionController::Caching::Pages
   include Rails.application.routes.url_helpers
 
   ACTION_CONTROLLER_METHODS = [

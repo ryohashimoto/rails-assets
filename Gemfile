@@ -22,7 +22,7 @@ gem 'newrelic_rpm'
 gem 'nokogiri', '>= 1.7.1'
 gem 'non-stupid-digest-assets'
 gem 'peach'
-gem 'pg'
+gem 'pg', '~> 0.21'
 gem 'postrank-uri'
 gem 'pry-rails'
 gem 'quiet_assets'
@@ -63,7 +63,6 @@ end
 group :development, :test do
   gem 'rspec-its'
   gem 'rspec-rails', '~> 3.9.1'
-  gem 'thin'
 end
 
 group :test do

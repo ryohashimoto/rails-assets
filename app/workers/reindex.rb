@@ -16,10 +16,6 @@ class Reindex
         generate_indexes
       end
     end
-    # Clear cache for components.json api endpoint
-    PageCacheManager.new.expire_page(controller: :components,
-                                     action: :index,
-                                     format: :json)
     true
   end
 
